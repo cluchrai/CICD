@@ -9,18 +9,25 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "@slack/bolt": "^4.7.0",
+    "@supabase/supabase-js": "^2.103.0",
+    "inngest": "^4.2.1",
     "next": "16.2.3",
+    "openai": "^6.34.0",
+    "probot": "^14.3.2",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^20.19.39",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.3",
     "tailwindcss": "^4",
+    "tsx": "^4.21.0",
     "typescript": "^5"
   }
 }
