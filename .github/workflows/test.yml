@@ -1,15 +1,8 @@
 name: Test Workflow
-
-on:
-  push:
-
+on: [push]
 jobs:
   test:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Print message
-        run: echo "GitHub Actions is alive 🚀"
+      - name: This will fail
+        run: exit 1
